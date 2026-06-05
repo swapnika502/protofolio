@@ -1,0 +1,6 @@
+{
+  "homepage": "https://swapnika502.github.io/portfolio",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}

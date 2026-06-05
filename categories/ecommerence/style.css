@@ -1,0 +1,52 @@
+body {
+
+    background-color:azure;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar{
+    width: 100%;
+    height: 80px;
+    background-color: black;
+}
+.banner-section{
+    border: 1px solid black;
+    width: 100%;
+    height: 150px;
+}
+.category-section{
+    border: 1px solid black;
+    width: 100%;
+    height: 150px;
+    display:flex;
+}
+.category-section ul li{
+    height: auto;
+    width: 100%;
+    display: flex;
+    gap:20px;
+    list-style:none;
+    border-radius: 8px;
+    flex-direction: row;
+}
+
+.arrvial-section{
+    border: 1px solid black;
+    width: 100%;
+    height: 150px;
+}
+.discount-section{
+
+    border: 1px solid black;
+    width: 100%;
+    height: 150px;
+}
+.footer-section{
+
+    border: 1px solid black;
+    width: 100%;
+    height: 150px;
+}
+
